@@ -1,8 +1,8 @@
 {
-  "versionCode": 20452,
-  "versionName": "2.4.52",
-  "notes": "1. 瘦身：安装包从21.9MB降到19.3MB（省2.5MB/11.6%），安装更快更省空间\\n2. 剔除未使用的Chromium网络库与多余语言资源，播放/下载/秒开等功能全部保留\\n3. 功能零删减：应用图标、电视横幅、内置配置、全部播放器内核原样保留",
+  "versionCode": 20453,
+  "versionName": "2.4.53",
+  "notes": "1. 下载优化：并发从64连接降到12，多任务不再互相挤兑导致全部失败\n2. 下载请求失败自动重试2次，成功率显著提升；地址解析改用独立线程，不被播放请求抢占\n3. 缓存管理：同系列集数按升序排列（第1集→第2集），不再按下载完成时间乱序\n4. 缓存页新增「重试失败」「管理」「重试选中」，失败任务一键重下、批量管理更方便",
   "apkUrl": "https://gh-proxy.org/https://github.com/ymxyyds112/yingbox-update/releases/download/latest/yingbox-latest.apk",
   "minVersionCode": 1,
-  "publishedAt": "2026-11-21"
+  "publishedAt": "2026-11-30"
 }
