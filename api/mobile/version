@@ -1,7 +1,7 @@
 {
-  "versionCode": 20458,
-  "versionName": "2.4.58",
-  "notes": "1. 修复「跟随系统」选后转不动：改用系统标准的自动旋转跟随方式，横竖拿手机自动切换\n2. 修复竖版首次显示异常、要清数据才正常：启动即按正确方向排版，无需清数据\n3. 修复竖版切横版仍是 3 个一行：切换后自动按横屏重排为 5 列，横竖屏各自独立比例",
+  "versionCode": 20459,
+  "versionName": "2.4.59",
+  "notes": "1. 修复横屏显示比例变差：横屏回到竖版功能开发前的样式，卡片大小与间距恢复正常\n2. 横屏与竖屏彻底独立：横屏 5 列宽版卡片、竖屏 3 列竖版大图，互不影响\n3. 保留上版修复：跟随系统可自动转、首次竖屏即正常、竖版切横版自动重排",
   "apkUrl": "https://gh-proxy.org/https://github.com/ymxyyds112/yingbox-update/releases/download/latest/yingbox-latest.apk",
   "minVersionCode": 1,
   "publishedAt": "2026-12-11"
