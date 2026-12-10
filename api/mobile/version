@@ -1,7 +1,7 @@
 {
-  "versionCode": 20460,
-  "versionName": "2.4.60",
-  "notes": "1. 彻底修复横竖版切换卡顿与比例错乱：切换瞬间不再用旧尺寸算缩放，改为等布局真正完成后重算\n2. 切换过程幂等去重，减少重复重绘，切换更顺滑\n3. 横屏保持宽版 5 列、竖屏保持竖版 3 列，两者独立互不影响",
+  "versionCode": 20461,
+  "versionName": "2.4.61",
+  "notes": "1. 紧急修复：上一版启动即崩溃无法打开的问题（缩放计算出现循环调用导致卡死），本版已彻底修复\n2. 方向切换改为等布局完成后再算缩放，切换不再卡顿、比例不再错乱\n3. 横屏 5 列、竖屏 3 列各自独立，互不影响",
   "apkUrl": "https://gh-proxy.org/https://github.com/ymxyyds112/yingbox-update/releases/download/latest/yingbox-latest.apk",
   "minVersionCode": 1,
   "publishedAt": "2026-12-11"
