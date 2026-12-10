@@ -1,8 +1,8 @@
 {
-  "versionCode": 20454,
-  "versionName": "2.4.54",
-  "notes": "1. 移除黄果数据源：站点、配置文件、设置页入口全部清除干净\n2. 修复升级按钮点不到：弹窗改为按屏幕实际高度自适应，小屏手机横屏下「检查更新」「立即更新」按钮不再被挤出屏幕\n3. 更新详情改为可滑动完整查看，不再只显示前几行\n4. 升级流程加固：弹窗偶发异常不再影响主流程使用",
+  "versionCode": 20455,
+  "versionName": "2.4.55",
+  "notes": "1. 新增显示模式切换：主页顶部「显示模式」按钮（在日期前），可选跟随系统/横屏/竖屏，切换立即生效无需重启\n2. 解除全部界面横屏锁定，手机竖着拿即可竖屏使用；播放页横竖屏切换按钮照常可用\n3. 横竖屏自适应：界面按屏宽等比缩放，各页面功能在横屏/竖屏下均可正常使用",
   "apkUrl": "https://gh-proxy.org/https://github.com/ymxyyds112/yingbox-update/releases/download/latest/yingbox-latest.apk",
   "minVersionCode": 1,
-  "publishedAt": "2026-12-10"
+  "publishedAt": "2026-12-11"
 }
