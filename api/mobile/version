@@ -1,7 +1,7 @@
 {
-  "versionCode": 20455,
-  "versionName": "2.4.55",
-  "notes": "1. 新增显示模式切换：主页顶部「显示模式」按钮（在日期前），可选跟随系统/横屏/竖屏，切换立即生效无需重启\n2. 解除全部界面横屏锁定，手机竖着拿即可竖屏使用；播放页横竖屏切换按钮照常可用\n3. 横竖屏自适应：界面按屏宽等比缩放，各页面功能在横屏/竖屏下均可正常使用",
+  "versionCode": 20456,
+  "versionName": "2.4.56",
+  "notes": "1. 修复竖屏显示效果：竖屏下字体与海报恢复正常大小，不再缩小一半，内容更清晰\n2. 竖屏推荐内容自动改为 3 列铺满屏宽，内容更充实，可上下滑动浏览点开\n3. 修复横竖屏切换后页面间距过大/错乱的问题，各页面切换后自动重算，横竖屏都紧凑有序",
   "apkUrl": "https://gh-proxy.org/https://github.com/ymxyyds112/yingbox-update/releases/download/latest/yingbox-latest.apk",
   "minVersionCode": 1,
   "publishedAt": "2026-12-11"
