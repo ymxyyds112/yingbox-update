@@ -1,7 +1,7 @@
 {
-  "versionCode": 20459,
-  "versionName": "2.4.59",
-  "notes": "1. 修复横屏显示比例变差：横屏回到竖版功能开发前的样式，卡片大小与间距恢复正常\n2. 横屏与竖屏彻底独立：横屏 5 列宽版卡片、竖屏 3 列竖版大图，互不影响\n3. 保留上版修复：跟随系统可自动转、首次竖屏即正常、竖版切横版自动重排",
+  "versionCode": 20460,
+  "versionName": "2.4.60",
+  "notes": "1. 彻底修复横竖版切换卡顿与比例错乱：切换瞬间不再用旧尺寸算缩放，改为等布局真正完成后重算\n2. 切换过程幂等去重，减少重复重绘，切换更顺滑\n3. 横屏保持宽版 5 列、竖屏保持竖版 3 列，两者独立互不影响",
   "apkUrl": "https://gh-proxy.org/https://github.com/ymxyyds112/yingbox-update/releases/download/latest/yingbox-latest.apk",
   "minVersionCode": 1,
   "publishedAt": "2026-12-11"
