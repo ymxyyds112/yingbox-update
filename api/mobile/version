@@ -1,7 +1,7 @@
 {
-  "versionCode": 20456,
-  "versionName": "2.4.56",
-  "notes": "1. 修复竖屏显示效果：竖屏下字体与海报恢复正常大小，不再缩小一半，内容更清晰\n2. 竖屏推荐内容自动改为 3 列铺满屏宽，内容更充实，可上下滑动浏览点开\n3. 修复横竖屏切换后页面间距过大/错乱的问题，各页面切换后自动重算，横竖屏都紧凑有序",
+  "versionCode": 20457,
+  "versionName": "2.4.57",
+  "notes": "1. 竖屏改为 3:4 竖版海报排版：卡片不再被压扁，5 行铺满整屏，画面充实不空荡\n2. 竖屏海报统一裁剪填充，横版海报也不会拉变形，比例更协调\n3. 竖屏推荐与分类页统一 3 列铺满屏宽，收藏/历史页同步适配\n4. 横屏保持不变，横竖屏切换后各页自动重算，均紧凑有序",
   "apkUrl": "https://gh-proxy.org/https://github.com/ymxyyds112/yingbox-update/releases/download/latest/yingbox-latest.apk",
   "minVersionCode": 1,
   "publishedAt": "2026-12-11"
